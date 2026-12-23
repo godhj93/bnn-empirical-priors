@@ -155,7 +155,7 @@ The bundled [Bayesian-Torch](https://github.com/IntelLabs/bayesian-torch) code r
 
 ```bibtex
 @inproceedings{shin2027empirical,
-  title     = {Empirical Priors for {Bayesian} Neural Networks via Weight Pruning Sensitivity},
+  title     = {Empirical Priors for Bayesian Neural Networks via Weight Pruning Sensitivity},
   author    = {Shin, Heejung and Kim, Jiwoo and Lee, Seulki and Oh, Hyondong},
   booktitle = {International Conference on Learning Representations},
   year      = {2027}
